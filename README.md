@@ -49,7 +49,7 @@ Me interesan los roles que combinan **arquitectura backend, automatización e in
 > Librería TypeScript para mapear iterables a funciones asíncronas con control de concurrencia.
 
 - Soporte para ejecución con Promises y con Worker Threads
-- Tipos genéricos · Sin dependencias · Publicada en npm
+- Tipos genéricos · Sin dependencias
 - Útil para pipelines de procesamiento paralelo controlado
 
 ---
